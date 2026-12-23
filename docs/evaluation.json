@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:00:14Z",
+  "generated_at": "2026-12-23T22:30:40Z",
   "source": "archive",
   "leverage": 1.0,
   "fee_pct": 0.05,
@@ -12,35 +12,35 @@
   "coins": {
     "BTC": {
       "inst_id": "BTC-USDT-SWAP",
-      "record_count": 285,
+      "record_count": 286,
       "sample_size": 284,
       "direction_accuracy_pct": {
-        "6": 53.52,
-        "12": 52.3,
-        "24": 48.94,
-        "36": 47.14,
-        "48": 45.32
+        "6": 53.68,
+        "12": 52.11,
+        "24": 49.12,
+        "36": 47.33,
+        "48": 45.52
       },
       "in_confidence_band_pct": {
-        "6": 76.41,
-        "12": 74.2,
-        "24": 70.57,
-        "36": 71.07,
-        "48": 68.35
+        "6": 76.49,
+        "12": 74.3,
+        "24": 70.67,
+        "36": 71.17,
+        "48": 68.46
       },
       "mae": {
-        "6": 572.345992,
-        "12": 842.220727,
-        "24": 1272.481859,
-        "36": 1534.880603,
-        "48": 1819.575989
+        "6": 571.298616,
+        "12": 840.748894,
+        "24": 1268.504229,
+        "36": 1533.479874,
+        "48": 1816.434106
       },
       "mape_pct": {
-        "6": 0.861,
-        "12": 1.302,
-        "24": 1.96,
+        "6": 0.86,
+        "12": 1.3,
+        "24": 1.954,
         "36": 2.371,
-        "48": 2.803
+        "48": 2.8
       },
       "predictions": [
         {
@@ -12875,7 +12875,7 @@
               "upper": 49304.27734375
             }
           },
-          "direction_correct": null
+          "direction_correct": true
         },
         {
           "generated_at": "2026-12-21T23:59:41Z",
@@ -13152,27 +13152,73 @@
             }
           },
           "direction_correct": null
+        },
+        {
+          "generated_at": "2026-12-23T22:30:38Z",
+          "coin": "BTC",
+          "inst_id": "BTC-USDT-SWAP",
+          "entry_ts": "2026-12-23T22:00:00Z",
+          "entry_price": 47183.1,
+          "side": "SELL",
+          "strength": "orta",
+          "expected_move_pct": -1.581,
+          "take_profit": 46065.08709753,
+          "stop_loss": 47853.90774148,
+          "atr": 447.20516099,
+          "checkpoints": {
+            "6": {
+              "ts": "2026-12-24T04:00:00Z",
+              "value": 47080.55859375,
+              "lower": 46435.62890625,
+              "upper": 47728.26171875
+            },
+            "12": {
+              "ts": "2026-12-24T10:00:00Z",
+              "value": 47059.3125,
+              "lower": 46197.84765625,
+              "upper": 47850.32421875
+            },
+            "24": {
+              "ts": "2026-12-24T22:00:00Z",
+              "value": 46846.26953125,
+              "lower": 45703.89453125,
+              "upper": 47788.546875
+            },
+            "36": {
+              "ts": "2026-12-25T10:00:00Z",
+              "value": 46658.2109375,
+              "lower": 45293.23046875,
+              "upper": 47761.94140625
+            },
+            "48": {
+              "ts": "2026-12-25T22:00:00Z",
+              "value": 46437.11328125,
+              "lower": 44895.4609375,
+              "upper": 47654.60546875
+            }
+          },
+          "direction_correct": null
         }
       ],
       "strategies": {
         "model": {
           "independent": {
             "count": 284,
-            "win_rate_pct": 36.62,
-            "direction_accuracy_pct": 45.77,
+            "win_rate_pct": 36.97,
+            "direction_accuracy_pct": 46.13,
             "exit_distribution": {
               "SL": 176,
               "TP": 100,
               "EXPIRED": 6,
               "INSUFFICIENT_DATA": 2
             },
-            "avg_win_pct": 1.663,
-            "avg_loss_pct": -1.0848,
-            "total_return_pct": -22.3019,
-            "compound_return_pct": -22.9535,
+            "avg_win_pct": 1.6474,
+            "avg_loss_pct": -1.0891,
+            "total_return_pct": -21.9781,
+            "compound_return_pct": -22.7032,
             "max_drawdown_pct": -48.6018,
             "max_drawdown_pct_additive": -65.0228,
-            "profit_factor": 0.8858,
+            "profit_factor": 0.8873,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -16564,10 +16610,10 @@
                 "side": "SELL",
                 "strength": "zayif",
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 9,
-                "pnl_pct": -0.3250794990973454,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 47168.6,
+                "hours_held": 18,
+                "pnl_pct": -0.16300528862573604,
                 "direction_correct": false
               },
               {
@@ -16576,11 +16622,11 @@
                 "side": "SELL",
                 "strength": "orta",
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 1,
-                "pnl_pct": -0.14044390895673464,
-                "direction_correct": false
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 47168.6,
+                "hours_held": 10,
+                "pnl_pct": 0.021331726870219322,
+                "direction_correct": true
               }
             ],
             "by_strength": {
@@ -16603,21 +16649,21 @@
               },
               "orta": {
                 "count": 87,
-                "win_rate_pct": 32.18,
-                "direction_accuracy_pct": 34.48,
+                "win_rate_pct": 33.33,
+                "direction_accuracy_pct": 35.63,
                 "exit_distribution": {
                   "SL": 57,
                   "TP": 28,
                   "EXPIRED": 1,
                   "INSUFFICIENT_DATA": 1
                 },
-                "avg_win_pct": 1.5439,
-                "avg_loss_pct": -1.0428,
-                "total_return_pct": -18.2966,
-                "compound_return_pct": -17.4784,
+                "avg_win_pct": 1.4914,
+                "avg_loss_pct": -1.0584,
+                "total_return_pct": -18.1349,
+                "compound_return_pct": -17.3447,
                 "max_drawdown_pct": -29.1676,
                 "max_drawdown_pct_additive": -34.0302,
-                "profit_factor": 0.7026
+                "profit_factor": 0.7046
               },
               "zayif": {
                 "count": 112,
@@ -16630,12 +16676,12 @@
                   "INSUFFICIENT_DATA": 1
                 },
                 "avg_win_pct": 1.5677,
-                "avg_loss_pct": -0.9367,
-                "total_return_pct": 5.2867,
-                "compound_return_pct": 3.9545,
+                "avg_loss_pct": -0.9343,
+                "total_return_pct": 5.4488,
+                "compound_return_pct": 4.1236,
                 "max_drawdown_pct": -15.118,
                 "max_drawdown_pct_additive": -16.036,
-                "profit_factor": 1.083
+                "profit_factor": 1.0858
               }
             },
             "by_side": {
@@ -16658,21 +16704,21 @@
               },
               "SELL": {
                 "count": 63,
-                "win_rate_pct": 46.03,
-                "direction_accuracy_pct": 60.32,
+                "win_rate_pct": 47.62,
+                "direction_accuracy_pct": 61.9,
                 "exit_distribution": {
                   "TP": 29,
                   "SL": 31,
                   "EXPIRED": 1,
                   "INSUFFICIENT_DATA": 2
                 },
-                "avg_win_pct": 1.3128,
-                "avg_loss_pct": -0.7983,
-                "total_return_pct": 10.9301,
-                "compound_return_pct": 11.0703,
+                "avg_win_pct": 1.2698,
+                "avg_loss_pct": -0.8133,
+                "total_return_pct": 11.254,
+                "compound_return_pct": 11.4312,
                 "max_drawdown_pct": -9.0913,
                 "max_drawdown_pct_additive": -9.489,
-                "profit_factor": 1.4027
+                "profit_factor": 1.4193
               }
             }
           },
@@ -16687,12 +16733,12 @@
               "INSUFFICIENT_DATA": 1
             },
             "avg_win_pct": 1.8532,
-            "avg_loss_pct": -1.2233,
-            "total_return_pct": -22.9614,
-            "compound_return_pct": -22.2843,
+            "avg_loss_pct": -1.2216,
+            "total_return_pct": -22.7993,
+            "compound_return_pct": -22.1579,
             "max_drawdown_pct": -35.7566,
             "max_drawdown_pct_additive": -43.086,
-            "profit_factor": 0.7982,
+            "profit_factor": 0.7993,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -18392,10 +18438,10 @@
                 "side": "SELL",
                 "strength": "zayif",
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 9,
-                "pnl_pct": -0.3250794990973454,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 47168.6,
+                "hours_held": 18,
+                "pnl_pct": -0.16300528862573604,
                 "direction_correct": false
               }
             ],
@@ -18445,12 +18491,12 @@
                   "INSUFFICIENT_DATA": 1
                 },
                 "avg_win_pct": 1.8276,
-                "avg_loss_pct": -0.9999,
-                "total_return_pct": 5.7283,
-                "compound_return_pct": 5.0983,
+                "avg_loss_pct": -0.9943,
+                "total_return_pct": 5.8903,
+                "compound_return_pct": 5.2692,
                 "max_drawdown_pct": -7.9796,
                 "max_drawdown_pct_additive": -8.1161,
-                "profit_factor": 1.1976
+                "profit_factor": 1.2043
               }
             },
             "by_side": {
@@ -18482,12 +18528,12 @@
                   "INSUFFICIENT_DATA": 1
                 },
                 "avg_win_pct": 1.3623,
-                "avg_loss_pct": -0.9395,
-                "total_return_pct": 9.1606,
-                "compound_return_pct": 9.3385,
+                "avg_loss_pct": -0.926,
+                "total_return_pct": 9.3227,
+                "compound_return_pct": 9.5163,
                 "max_drawdown_pct": -2.516,
                 "max_drawdown_pct_additive": -2.5299,
-                "profit_factor": 1.8125
+                "profit_factor": 1.839
               }
             }
           }
@@ -18495,21 +18541,20 @@
         "always_buy": {
           "independent": {
             "count": 284,
-            "win_rate_pct": 34.51,
-            "direction_accuracy_pct": 41.2,
+            "win_rate_pct": 34.15,
+            "direction_accuracy_pct": 40.85,
             "exit_distribution": {
-              "SL": 184,
+              "SL": 186,
               "TP": 91,
-              "EXPIRED": 7,
-              "INSUFFICIENT_DATA": 2
+              "EXPIRED": 7
             },
-            "avg_win_pct": 1.6094,
-            "avg_loss_pct": -1.1012,
-            "total_return_pct": -47.0976,
-            "compound_return_pct": -39.8221,
+            "avg_win_pct": 1.6247,
+            "avg_loss_pct": -1.1151,
+            "total_return_pct": -50.923,
+            "compound_return_pct": -42.1018,
             "max_drawdown_pct": -58.5917,
             "max_drawdown_pct_additive": -86.3626,
-            "profit_factor": 0.7701,
+            "profit_factor": 0.7558,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -21900,11 +21945,11 @@
                 "entry_price": 47138.9,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 9,
-                "pnl_pct": 0.1250794990973454,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T15:00:00Z",
+                "exit_price": 46178.86753259,
+                "hours_held": 11,
+                "pnl_pct": -2.1366034578872175,
                 "direction_correct": true
               },
               {
@@ -21912,32 +21957,31 @@
                 "entry_price": 47225.9,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 1,
-                "pnl_pct": -0.05955609104326536,
-                "direction_correct": true
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 46506.49846853,
+                "hours_held": 2,
+                "pnl_pct": -1.6233198974926915,
+                "direction_correct": false
               }
             ]
           },
           "single_position": {
             "count": 143,
-            "win_rate_pct": 29.37,
+            "win_rate_pct": 28.67,
             "direction_accuracy_pct": 43.36,
             "exit_distribution": {
-              "SL": 100,
+              "SL": 101,
               "TP": 37,
-              "EXPIRED": 5,
-              "INSUFFICIENT_DATA": 1
+              "EXPIRED": 5
             },
-            "avg_win_pct": 1.8979,
-            "avg_loss_pct": -1.214,
-            "total_return_pct": -42.9056,
-            "compound_return_pct": -36.3126,
+            "avg_win_pct": 1.9411,
+            "avg_loss_pct": -1.2231,
+            "total_return_pct": -45.1672,
+            "compound_return_pct": -37.7512,
             "max_drawdown_pct": -45.1402,
             "max_drawdown_pct_additive": -58.8599,
-            "profit_factor": 0.6501,
+            "profit_factor": 0.6379,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -23648,11 +23692,11 @@
                 "entry_price": 47138.9,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 9,
-                "pnl_pct": 0.1250794990973454,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T15:00:00Z",
+                "exit_price": 46178.86753259,
+                "hours_held": 11,
+                "pnl_pct": -2.1366034578872175,
                 "direction_correct": true
               }
             ]
@@ -23661,21 +23705,20 @@
         "momentum": {
           "independent": {
             "count": 284,
-            "win_rate_pct": 34.51,
-            "direction_accuracy_pct": 41.2,
+            "win_rate_pct": 34.15,
+            "direction_accuracy_pct": 40.85,
             "exit_distribution": {
-              "SL": 184,
+              "SL": 186,
               "TP": 91,
-              "EXPIRED": 7,
-              "INSUFFICIENT_DATA": 2
+              "EXPIRED": 7
             },
-            "avg_win_pct": 1.6094,
-            "avg_loss_pct": -1.1012,
-            "total_return_pct": -47.0976,
-            "compound_return_pct": -39.8221,
+            "avg_win_pct": 1.6247,
+            "avg_loss_pct": -1.1151,
+            "total_return_pct": -50.923,
+            "compound_return_pct": -42.1018,
             "max_drawdown_pct": -58.5917,
             "max_drawdown_pct_additive": -86.3626,
-            "profit_factor": 0.7701,
+            "profit_factor": 0.7558,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -27066,11 +27109,11 @@
                 "entry_price": 47138.9,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 9,
-                "pnl_pct": 0.1250794990973454,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T15:00:00Z",
+                "exit_price": 46178.86753259,
+                "hours_held": 11,
+                "pnl_pct": -2.1366034578872175,
                 "direction_correct": true
               },
               {
@@ -27078,32 +27121,31 @@
                 "entry_price": 47225.9,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 1,
-                "pnl_pct": -0.05955609104326536,
-                "direction_correct": true
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 46506.49846853,
+                "hours_held": 2,
+                "pnl_pct": -1.6233198974926915,
+                "direction_correct": false
               }
             ]
           },
           "single_position": {
             "count": 143,
-            "win_rate_pct": 29.37,
+            "win_rate_pct": 28.67,
             "direction_accuracy_pct": 43.36,
             "exit_distribution": {
-              "SL": 100,
+              "SL": 101,
               "TP": 37,
-              "EXPIRED": 5,
-              "INSUFFICIENT_DATA": 1
+              "EXPIRED": 5
             },
-            "avg_win_pct": 1.8979,
-            "avg_loss_pct": -1.214,
-            "total_return_pct": -42.9056,
-            "compound_return_pct": -36.3126,
+            "avg_win_pct": 1.9411,
+            "avg_loss_pct": -1.2231,
+            "total_return_pct": -45.1672,
+            "compound_return_pct": -37.7512,
             "max_drawdown_pct": -45.1402,
             "max_drawdown_pct_additive": -58.8599,
-            "profit_factor": 0.6501,
+            "profit_factor": 0.6379,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -28814,11 +28856,11 @@
                 "entry_price": 47138.9,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 9,
-                "pnl_pct": 0.1250794990973454,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T15:00:00Z",
+                "exit_price": 46178.86753259,
+                "hours_held": 11,
+                "pnl_pct": -2.1366034578872175,
                 "direction_correct": true
               }
             ]
@@ -28828,20 +28870,20 @@
           "independent": {
             "count": 284,
             "win_rate_pct": 35.92,
-            "direction_accuracy_pct": 48.24,
+            "direction_accuracy_pct": 48.59,
             "exit_distribution": {
-              "SL": 175,
+              "SL": 176,
               "TP": 95,
               "EXPIRED": 12,
-              "INSUFFICIENT_DATA": 2
+              "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 1.5153,
-            "avg_loss_pct": -1.095,
-            "total_return_pct": -44.7408,
-            "compound_return_pct": -38.188,
+            "avg_win_pct": 1.5142,
+            "avg_loss_pct": -1.106,
+            "total_return_pct": -46.8407,
+            "compound_return_pct": -39.4863,
             "max_drawdown_pct": -52.3338,
             "max_drawdown_pct_additive": -71.8936,
-            "profit_factor": 0.7755,
+            "profit_factor": 0.7673,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -32232,11 +32274,11 @@
                 "entry_price": 47138.9,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 9,
-                "pnl_pct": 0.1250794990973454,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T15:00:00Z",
+                "exit_price": 46178.86753259,
+                "hours_held": 11,
+                "pnl_pct": -2.1366034578872175,
                 "direction_correct": true
               },
               {
@@ -32245,31 +32287,30 @@
                 "side": "SELL",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 1,
-                "pnl_pct": -0.14044390895673464,
-                "direction_correct": false
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 47168.6,
+                "hours_held": 10,
+                "pnl_pct": 0.021331726870219322,
+                "direction_correct": true
               }
             ]
           },
           "single_position": {
             "count": 143,
-            "win_rate_pct": 33.57,
+            "win_rate_pct": 32.87,
             "direction_accuracy_pct": 51.75,
             "exit_distribution": {
-              "SL": 91,
+              "SL": 92,
               "TP": 43,
-              "EXPIRED": 8,
-              "INSUFFICIENT_DATA": 1
+              "EXPIRED": 8
             },
-            "avg_win_pct": 1.8213,
-            "avg_loss_pct": -1.1974,
-            "total_return_pct": -26.3309,
-            "compound_return_pct": -24.8102,
+            "avg_win_pct": 1.8574,
+            "avg_loss_pct": -1.2072,
+            "total_return_pct": -28.5926,
+            "compound_return_pct": -26.5086,
             "max_drawdown_pct": -39.0785,
             "max_drawdown_pct_additive": -48.409,
-            "profit_factor": 0.7685,
+            "profit_factor": 0.7533,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -33980,11 +34021,11 @@
                 "entry_price": 47138.9,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 47245.0,
-                "hours_held": 9,
-                "pnl_pct": 0.1250794990973454,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T15:00:00Z",
+                "exit_price": 46178.86753259,
+                "hours_held": 11,
+                "pnl_pct": -2.1366034578872175,
                 "direction_correct": true
               }
             ]
@@ -33994,35 +34035,35 @@
     },
     "ETH": {
       "inst_id": "ETH-USDT-SWAP",
-      "record_count": 285,
+      "record_count": 286,
       "sample_size": 284,
       "direction_accuracy_pct": {
-        "6": 60.92,
-        "12": 56.89,
-        "24": 52.48,
-        "36": 50.0,
-        "48": 52.16
+        "6": 61.05,
+        "12": 57.04,
+        "24": 52.65,
+        "36": 50.18,
+        "48": 51.97
       },
       "in_confidence_band_pct": {
-        "6": 76.41,
-        "12": 78.45,
-        "24": 71.63,
-        "36": 73.21,
-        "48": 67.27
+        "6": 76.49,
+        "12": 78.52,
+        "24": 72.08,
+        "36": 73.31,
+        "48": 67.38
       },
       "mae": {
-        "6": 22.260703,
-        "12": 31.349135,
-        "24": 45.154792,
-        "36": 55.137837,
-        "48": 63.227263
+        "6": 22.203391,
+        "12": 31.259058,
+        "24": 44.951418,
+        "36": 55.098919,
+        "48": 63.055816
       },
       "mape_pct": {
-        "6": 1.089,
-        "12": 1.582,
-        "24": 2.265,
-        "36": 2.789,
-        "48": 3.186
+        "6": 1.087,
+        "12": 1.578,
+        "24": 2.254,
+        "36": 2.79,
+        "48": 3.178
       },
       "predictions": [
         {
@@ -46857,7 +46898,7 @@
               "upper": 1559.2322998
             }
           },
-          "direction_correct": null
+          "direction_correct": false
         },
         {
           "generated_at": "2026-12-21T23:59:41Z",
@@ -47134,27 +47175,73 @@
             }
           },
           "direction_correct": null
+        },
+        {
+          "generated_at": "2026-12-23T22:30:38Z",
+          "coin": "ETH",
+          "inst_id": "ETH-USDT-SWAP",
+          "entry_ts": "2026-12-23T22:00:00Z",
+          "entry_price": 1527.96,
+          "side": "SELL",
+          "strength": "orta",
+          "expected_move_pct": -1.469,
+          "take_profit": 1488.72164243,
+          "stop_loss": 1551.50301454,
+          "atr": 15.69534303,
+          "checkpoints": {
+            "6": {
+              "ts": "2026-12-24T04:00:00Z",
+              "value": 1522.66381836,
+              "lower": 1493.05102539,
+              "upper": 1551.30664062
+            },
+            "12": {
+              "ts": "2026-12-24T10:00:00Z",
+              "value": 1519.97021484,
+              "lower": 1476.48840332,
+              "upper": 1558.74621582
+            },
+            "24": {
+              "ts": "2026-12-24T22:00:00Z",
+              "value": 1510.97900391,
+              "lower": 1452.8659668,
+              "upper": 1560.88769531
+            },
+            "36": {
+              "ts": "2026-12-25T10:00:00Z",
+              "value": 1507.76489258,
+              "lower": 1435.92712402,
+              "upper": 1567.79101562
+            },
+            "48": {
+              "ts": "2026-12-25T22:00:00Z",
+              "value": 1505.51135254,
+              "lower": 1425.82568359,
+              "upper": 1571.92700195
+            }
+          },
+          "direction_correct": null
         }
       ],
       "strategies": {
         "model": {
           "independent": {
             "count": 284,
-            "win_rate_pct": 42.96,
-            "direction_accuracy_pct": 52.11,
+            "win_rate_pct": 43.31,
+            "direction_accuracy_pct": 51.76,
             "exit_distribution": {
-              "TP": 109,
+              "TP": 111,
               "SL": 159,
               "EXPIRED": 13,
-              "INSUFFICIENT_DATA": 3
+              "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 1.8309,
-            "avg_loss_pct": -1.3591,
-            "total_return_pct": 3.1945,
-            "compound_return_pct": -1.4718,
+            "avg_win_pct": 1.8487,
+            "avg_loss_pct": -1.3686,
+            "total_return_pct": 7.0356,
+            "compound_return_pct": 2.3153,
             "max_drawdown_pct": -36.5806,
             "max_drawdown_pct_additive": -44.4526,
-            "profit_factor": 1.0145,
+            "profit_factor": 1.0319,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -50533,11 +50620,11 @@
                 "entry_price": 1551.72,
                 "side": "SELL",
                 "strength": "orta",
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 15,
-                "pnl_pct": 1.808849534709878,
+                "exit_reason": "TP",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 1498.19001572,
+                "hours_held": 16,
+                "pnl_pct": 3.3497192969736846,
                 "direction_correct": true
               },
               {
@@ -50546,61 +50633,60 @@
                 "side": "SELL",
                 "strength": "orta",
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 9,
-                "pnl_pct": -0.096715172617667,
-                "direction_correct": true
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 1527.05,
+                "hours_held": 18,
+                "pnl_pct": -0.4219130834674548,
+                "direction_correct": false
               },
               {
                 "entry_ts": "2026-12-23T12:00:00Z",
                 "entry_price": 1521.27,
                 "side": "SELL",
                 "strength": "guclu",
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 1,
-                "pnl_pct": -0.154559677111882,
+                "exit_reason": "TP",
+                "exit_ts": "2026-12-23T15:00:00Z",
+                "exit_price": 1482.1597057,
+                "hours_held": 3,
+                "pnl_pct": 2.470897625010687,
                 "direction_correct": false
               }
             ],
             "by_strength": {
               "guclu": {
                 "count": 59,
-                "win_rate_pct": 45.76,
+                "win_rate_pct": 47.46,
                 "direction_accuracy_pct": 50.85,
                 "exit_distribution": {
-                  "TP": 22,
+                  "TP": 23,
                   "SL": 31,
-                  "EXPIRED": 5,
-                  "INSUFFICIENT_DATA": 1
+                  "EXPIRED": 5
                 },
-                "avg_win_pct": 1.8514,
-                "avg_loss_pct": -1.5178,
-                "total_return_pct": 1.4182,
-                "compound_return_pct": 0.3603,
+                "avg_win_pct": 1.8735,
+                "avg_loss_pct": -1.5618,
+                "total_return_pct": 4.0437,
+                "compound_return_pct": 2.9993,
                 "max_drawdown_pct": -19.2017,
                 "max_drawdown_pct_additive": -20.8935,
-                "profit_factor": 1.0292
+                "profit_factor": 1.0835
               },
               "orta": {
                 "count": 88,
                 "win_rate_pct": 52.27,
-                "direction_accuracy_pct": 52.27,
+                "direction_accuracy_pct": 51.14,
                 "exit_distribution": {
-                  "TP": 41,
+                  "TP": 42,
                   "SL": 41,
                   "EXPIRED": 4,
-                  "INSUFFICIENT_DATA": 2
+                  "INSUFFICIENT_DATA": 1
                 },
-                "avg_win_pct": 1.9449,
-                "avg_loss_pct": -1.3897,
-                "total_return_pct": 31.0966,
-                "compound_return_pct": 33.8205,
+                "avg_win_pct": 1.9784,
+                "avg_loss_pct": -1.3975,
+                "total_return_pct": 32.3123,
+                "compound_return_pct": 35.4036,
                 "max_drawdown_pct": -12.1532,
                 "max_drawdown_pct_additive": -12.8006,
-                "profit_factor": 1.5328
+                "profit_factor": 1.5505
               },
               "zayif": {
                 "count": 137,
@@ -50640,20 +50726,20 @@
               },
               "SELL": {
                 "count": 83,
-                "win_rate_pct": 51.81,
-                "direction_accuracy_pct": 72.29,
+                "win_rate_pct": 53.01,
+                "direction_accuracy_pct": 71.08,
                 "exit_distribution": {
-                  "TP": 42,
+                  "TP": 44,
                   "SL": 38,
-                  "INSUFFICIENT_DATA": 3
+                  "INSUFFICIENT_DATA": 1
                 },
-                "avg_win_pct": 1.6041,
-                "avg_loss_pct": -1.2083,
-                "total_return_pct": 20.6413,
-                "compound_return_pct": 21.7185,
+                "avg_win_pct": 1.6588,
+                "avg_loss_pct": -1.2437,
+                "total_return_pct": 24.4824,
+                "compound_return_pct": 26.397,
                 "max_drawdown_pct": -9.8937,
                 "max_drawdown_pct_additive": -10.3093,
-                "profit_factor": 1.4271
+                "profit_factor": 1.5048
               }
             }
           },
@@ -50662,18 +50748,17 @@
             "win_rate_pct": 42.36,
             "direction_accuracy_pct": 49.31,
             "exit_distribution": {
-              "TP": 55,
+              "TP": 56,
               "SL": 83,
-              "EXPIRED": 5,
-              "INSUFFICIENT_DATA": 1
+              "EXPIRED": 5
             },
-            "avg_win_pct": 2.1037,
+            "avg_win_pct": 2.1289,
             "avg_loss_pct": -1.5148,
-            "total_return_pct": 2.5973,
-            "compound_return_pct": -0.2907,
+            "total_return_pct": 4.1382,
+            "compound_return_pct": 1.2184,
             "max_drawdown_pct": -22.4791,
             "max_drawdown_pct_additive": -25.0941,
-            "profit_factor": 1.0207,
+            "profit_factor": 1.0329,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -52396,11 +52481,11 @@
                 "entry_price": 1551.72,
                 "side": "SELL",
                 "strength": "orta",
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 15,
-                "pnl_pct": 1.808849534709878,
+                "exit_reason": "TP",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 1498.19001572,
+                "hours_held": 16,
+                "pnl_pct": 3.3497192969736846,
                 "direction_correct": true
               }
             ],
@@ -52428,17 +52513,16 @@
                 "direction_accuracy_pct": 39.58,
                 "exit_distribution": {
                   "SL": 29,
-                  "TP": 17,
-                  "EXPIRED": 1,
-                  "INSUFFICIENT_DATA": 1
+                  "TP": 18,
+                  "EXPIRED": 1
                 },
-                "avg_win_pct": 2.4016,
+                "avg_win_pct": 2.4827,
                 "avg_loss_pct": -1.5258,
-                "total_return_pct": 1.3831,
-                "compound_return_pct": 0.2102,
+                "total_return_pct": 2.9239,
+                "compound_return_pct": 1.7269,
                 "max_drawdown_pct": -13.327,
                 "max_drawdown_pct_additive": -14.1549,
-                "profit_factor": 1.0313
+                "profit_factor": 1.0661
               },
               "zayif": {
                 "count": 62,
@@ -52481,17 +52565,16 @@
                 "win_rate_pct": 59.46,
                 "direction_accuracy_pct": 67.57,
                 "exit_distribution": {
-                  "TP": 21,
-                  "SL": 15,
-                  "INSUFFICIENT_DATA": 1
+                  "TP": 22,
+                  "SL": 15
                 },
-                "avg_win_pct": 1.7699,
+                "avg_win_pct": 1.84,
                 "avg_loss_pct": -1.3958,
-                "total_return_pct": 18.0013,
-                "compound_return_pct": 19.0664,
+                "total_return_pct": 19.5421,
+                "compound_return_pct": 20.8684,
                 "max_drawdown_pct": -4.3654,
                 "max_drawdown_pct_additive": -4.3795,
-                "profit_factor": 1.8598
+                "profit_factor": 1.9334
               }
             }
           }
@@ -52500,20 +52583,19 @@
           "independent": {
             "count": 284,
             "win_rate_pct": 35.92,
-            "direction_accuracy_pct": 39.08,
+            "direction_accuracy_pct": 39.44,
             "exit_distribution": {
-              "SL": 179,
+              "SL": 181,
               "TP": 89,
-              "EXPIRED": 14,
-              "INSUFFICIENT_DATA": 2
+              "EXPIRED": 14
             },
             "avg_win_pct": 1.8854,
-            "avg_loss_pct": -1.3287,
-            "total_return_pct": -49.5035,
-            "compound_return_pct": -41.7597,
+            "avg_loss_pct": -1.3485,
+            "total_return_pct": -53.1153,
+            "compound_return_pct": -43.8462,
             "max_drawdown_pct": -58.9287,
             "max_drawdown_pct_additive": -86.7607,
-            "profit_factor": 0.7953,
+            "profit_factor": 0.7836,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -55904,23 +55986,23 @@
                 "entry_price": 1522.15,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 9,
-                "pnl_pct": -0.10328482738233301,
-                "direction_correct": false
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 1491.43262258,
+                "hours_held": 10,
+                "pnl_pct": -2.118025648917656,
+                "direction_correct": true
               },
               {
                 "entry_ts": "2026-12-23T12:00:00Z",
                 "entry_price": 1521.27,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 1,
-                "pnl_pct": -0.045440322888118015,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 1497.80382342,
+                "hours_held": 2,
+                "pnl_pct": -1.6425385750064032,
                 "direction_correct": true
               }
             ]
@@ -55928,20 +56010,19 @@
           "single_position": {
             "count": 147,
             "win_rate_pct": 32.65,
-            "direction_accuracy_pct": 40.14,
+            "direction_accuracy_pct": 40.82,
             "exit_distribution": {
-              "SL": 98,
+              "SL": 99,
               "TP": 42,
-              "EXPIRED": 6,
-              "INSUFFICIENT_DATA": 1
+              "EXPIRED": 6
             },
             "avg_win_pct": 2.1853,
-            "avg_loss_pct": -1.4715,
-            "total_return_pct": -40.7839,
-            "compound_return_pct": -35.3384,
+            "avg_loss_pct": -1.4918,
+            "total_return_pct": -42.7986,
+            "compound_return_pct": -36.6425,
             "max_drawdown_pct": -40.091,
             "max_drawdown_pct_additive": -49.7472,
-            "profit_factor": 0.72,
+            "profit_factor": 0.7102,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -57700,12 +57781,12 @@
                 "entry_price": 1522.15,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 9,
-                "pnl_pct": -0.10328482738233301,
-                "direction_correct": false
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 1491.43262258,
+                "hours_held": 10,
+                "pnl_pct": -2.118025648917656,
+                "direction_correct": true
               }
             ]
           }
@@ -57714,20 +57795,19 @@
           "independent": {
             "count": 284,
             "win_rate_pct": 35.92,
-            "direction_accuracy_pct": 39.08,
+            "direction_accuracy_pct": 39.44,
             "exit_distribution": {
-              "SL": 179,
+              "SL": 181,
               "TP": 89,
-              "EXPIRED": 14,
-              "INSUFFICIENT_DATA": 2
+              "EXPIRED": 14
             },
             "avg_win_pct": 1.8854,
-            "avg_loss_pct": -1.3287,
-            "total_return_pct": -49.5035,
-            "compound_return_pct": -41.7597,
+            "avg_loss_pct": -1.3485,
+            "total_return_pct": -53.1153,
+            "compound_return_pct": -43.8462,
             "max_drawdown_pct": -58.9287,
             "max_drawdown_pct_additive": -86.7607,
-            "profit_factor": 0.7953,
+            "profit_factor": 0.7836,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -61118,23 +61198,23 @@
                 "entry_price": 1522.15,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 9,
-                "pnl_pct": -0.10328482738233301,
-                "direction_correct": false
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 1491.43262258,
+                "hours_held": 10,
+                "pnl_pct": -2.118025648917656,
+                "direction_correct": true
               },
               {
                 "entry_ts": "2026-12-23T12:00:00Z",
                 "entry_price": 1521.27,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 1,
-                "pnl_pct": -0.045440322888118015,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 1497.80382342,
+                "hours_held": 2,
+                "pnl_pct": -1.6425385750064032,
                 "direction_correct": true
               }
             ]
@@ -61142,20 +61222,19 @@
           "single_position": {
             "count": 147,
             "win_rate_pct": 32.65,
-            "direction_accuracy_pct": 40.14,
+            "direction_accuracy_pct": 40.82,
             "exit_distribution": {
-              "SL": 98,
+              "SL": 99,
               "TP": 42,
-              "EXPIRED": 6,
-              "INSUFFICIENT_DATA": 1
+              "EXPIRED": 6
             },
             "avg_win_pct": 2.1853,
-            "avg_loss_pct": -1.4715,
-            "total_return_pct": -40.7839,
-            "compound_return_pct": -35.3384,
+            "avg_loss_pct": -1.4918,
+            "total_return_pct": -42.7986,
+            "compound_return_pct": -36.6425,
             "max_drawdown_pct": -40.091,
             "max_drawdown_pct_additive": -49.7472,
-            "profit_factor": 0.72,
+            "profit_factor": 0.7102,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -62914,12 +62993,12 @@
                 "entry_price": 1522.15,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 9,
-                "pnl_pct": -0.10328482738233301,
-                "direction_correct": false
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 1491.43262258,
+                "hours_held": 10,
+                "pnl_pct": -2.118025648917656,
+                "direction_correct": true
               }
             ]
           }
@@ -62927,21 +63006,21 @@
         "random": {
           "independent": {
             "count": 284,
-            "win_rate_pct": 44.72,
-            "direction_accuracy_pct": 53.17,
+            "win_rate_pct": 45.07,
+            "direction_accuracy_pct": 52.82,
             "exit_distribution": {
-              "TP": 117,
+              "TP": 119,
               "SL": 151,
               "EXPIRED": 13,
-              "INSUFFICIENT_DATA": 3
+              "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 1.8885,
-            "avg_loss_pct": -1.3298,
-            "total_return_pct": 31.0625,
-            "compound_return_pct": 30.0881,
+            "avg_win_pct": 1.905,
+            "avg_loss_pct": -1.3394,
+            "total_return_pct": 34.9036,
+            "compound_return_pct": 35.0882,
             "max_drawdown_pct": -17.8357,
             "max_drawdown_pct_additive": -18.9898,
-            "profit_factor": 1.1488,
+            "profit_factor": 1.167,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -66320,11 +66399,11 @@
                 "entry_price": 1551.72,
                 "side": "SELL",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 15,
-                "pnl_pct": 1.808849534709878,
+                "exit_reason": "TP",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 1498.19001572,
+                "hours_held": 16,
+                "pnl_pct": 3.3497192969736846,
                 "direction_correct": true
               },
               {
@@ -66333,22 +66412,22 @@
                 "side": "SELL",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 9,
-                "pnl_pct": -0.096715172617667,
-                "direction_correct": true
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 1527.05,
+                "hours_held": 18,
+                "pnl_pct": -0.4219130834674548,
+                "direction_correct": false
               },
               {
                 "entry_ts": "2026-12-23T12:00:00Z",
                 "entry_price": 1521.27,
                 "side": "SELL",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 1,
-                "pnl_pct": -0.154559677111882,
+                "exit_reason": "TP",
+                "exit_ts": "2026-12-23T15:00:00Z",
+                "exit_price": 1482.1597057,
+                "hours_held": 3,
+                "pnl_pct": 2.470897625010687,
                 "direction_correct": false
               }
             ]
@@ -66358,18 +66437,17 @@
             "win_rate_pct": 50.7,
             "direction_accuracy_pct": 56.34,
             "exit_distribution": {
-              "TP": 67,
+              "TP": 68,
               "SL": 69,
-              "EXPIRED": 5,
-              "INSUFFICIENT_DATA": 1
+              "EXPIRED": 5
             },
-            "avg_win_pct": 2.0883,
+            "avg_win_pct": 2.1097,
             "avg_loss_pct": -1.5294,
-            "total_return_pct": 43.3019,
-            "compound_return_pct": 49.6738,
+            "total_return_pct": 44.8428,
+            "compound_return_pct": 51.9391,
             "max_drawdown_pct": -11.7216,
             "max_drawdown_pct_additive": -12.0882,
-            "profit_factor": 1.4045,
+            "profit_factor": 1.4189,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -68068,11 +68146,11 @@
                 "entry_price": 1551.72,
                 "side": "SELL",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 1522.1,
-                "hours_held": 15,
-                "pnl_pct": 1.808849534709878,
+                "exit_reason": "TP",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 1498.19001572,
+                "hours_held": 16,
+                "pnl_pct": 3.3497192969736846,
                 "direction_correct": true
               }
             ]
@@ -68082,35 +68160,35 @@
     },
     "XRP": {
       "inst_id": "XRP-USDT-SWAP",
-      "record_count": 285,
+      "record_count": 286,
       "sample_size": 284,
       "direction_accuracy_pct": {
-        "6": 48.24,
-        "12": 52.65,
-        "24": 59.22,
-        "36": 58.21,
-        "48": 52.52
+        "6": 48.07,
+        "12": 52.82,
+        "24": 59.36,
+        "36": 58.36,
+        "48": 52.69
       },
       "in_confidence_band_pct": {
-        "6": 79.23,
-        "12": 75.97,
-        "24": 73.4,
-        "36": 75.36,
-        "48": 73.02
+        "6": 79.3,
+        "12": 76.06,
+        "24": 73.5,
+        "36": 75.44,
+        "48": 73.12
       },
       "mae": {
-        "6": 0.013634,
-        "12": 0.019605,
-        "24": 0.028638,
-        "36": 0.033592,
-        "48": 0.038385
+        "6": 0.013608,
+        "12": 0.019541,
+        "24": 0.028534,
+        "36": 0.033556,
+        "48": 0.03825
       },
       "mape_pct": {
-        "6": 1.172,
-        "12": 1.709,
-        "24": 2.474,
+        "6": 1.17,
+        "12": 1.703,
+        "24": 2.465,
         "36": 2.954,
-        "48": 3.396
+        "48": 3.384
       },
       "predictions": [
         {
@@ -80945,7 +81023,7 @@
               "upper": 0.80106556
             }
           },
-          "direction_correct": null
+          "direction_correct": true
         },
         {
           "generated_at": "2026-12-21T23:59:41Z",
@@ -81222,6 +81300,52 @@
             }
           },
           "direction_correct": null
+        },
+        {
+          "generated_at": "2026-12-23T22:30:38Z",
+          "coin": "XRP",
+          "inst_id": "XRP-USDT-SWAP",
+          "entry_ts": "2026-12-23T22:00:00Z",
+          "entry_price": 0.7758,
+          "side": "SELL",
+          "strength": "zayif",
+          "expected_move_pct": -0.438,
+          "take_profit": 0.75800826,
+          "stop_loss": 0.78647504,
+          "atr": 0.0071167,
+          "checkpoints": {
+            "6": {
+              "ts": "2026-12-24T04:00:00Z",
+              "value": 0.77533811,
+              "lower": 0.76140863,
+              "upper": 0.78744143
+            },
+            "12": {
+              "ts": "2026-12-24T10:00:00Z",
+              "value": 0.77754968,
+              "lower": 0.75927836,
+              "upper": 0.7936784
+            },
+            "24": {
+              "ts": "2026-12-24T22:00:00Z",
+              "value": 0.77462167,
+              "lower": 0.75091386,
+              "upper": 0.79476225
+            },
+            "36": {
+              "ts": "2026-12-25T10:00:00Z",
+              "value": 0.77253681,
+              "lower": 0.74338907,
+              "upper": 0.79627335
+            },
+            "48": {
+              "ts": "2026-12-25T22:00:00Z",
+              "value": 0.77240032,
+              "lower": 0.74040061,
+              "upper": 0.7993418
+            }
+          },
+          "direction_correct": null
         }
       ],
       "strategies": {
@@ -81232,17 +81356,17 @@
             "direction_accuracy_pct": 53.52,
             "exit_distribution": {
               "TP": 107,
-              "SL": 166,
+              "SL": 167,
               "EXPIRED": 9,
-              "INSUFFICIENT_DATA": 2
+              "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.1933,
-            "avg_loss_pct": -1.4926,
-            "total_return_pct": 3.6549,
-            "compound_return_pct": -1.881,
+            "avg_win_pct": 2.2031,
+            "avg_loss_pct": -1.5013,
+            "total_return_pct": 3.3467,
+            "compound_return_pct": -2.2023,
             "max_drawdown_pct": -45.7882,
             "max_drawdown_pct_additive": -58.9501,
-            "profit_factor": 1.0146,
+            "profit_factor": 1.0133,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -84634,10 +84758,10 @@
                 "side": "BUY",
                 "strength": "zayif",
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 9,
-                "pnl_pct": 0.0699346405228716,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 0.775,
+                "hours_held": 18,
+                "pnl_pct": 1.2071895424836612,
                 "direction_correct": true
               },
               {
@@ -84645,11 +84769,11 @@
                 "entry_price": 0.766,
                 "side": "SELL",
                 "strength": "zayif",
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 1,
-                "pnl_pct": -0.13916449086161448,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 0.77737264,
+                "hours_held": 10,
+                "pnl_pct": -1.5846788511749408,
                 "direction_correct": false
               }
             ],
@@ -84693,18 +84817,18 @@
                 "win_rate_pct": 39.39,
                 "direction_accuracy_pct": 50.0,
                 "exit_distribution": {
-                  "SL": 79,
+                  "SL": 80,
                   "TP": 50,
                   "EXPIRED": 1,
-                  "INSUFFICIENT_DATA": 2
+                  "INSUFFICIENT_DATA": 1
                 },
-                "avg_win_pct": 2.0586,
-                "avg_loss_pct": -1.5607,
-                "total_return_pct": -17.8062,
-                "compound_return_pct": -18.2702,
+                "avg_win_pct": 2.0805,
+                "avg_loss_pct": -1.5787,
+                "total_return_pct": -18.1145,
+                "compound_return_pct": -18.5378,
                 "max_drawdown_pct": -26.9436,
                 "max_drawdown_pct_additive": -29.4207,
-                "profit_factor": 0.8574
+                "profit_factor": 0.8566
               }
             },
             "by_side": {
@@ -84718,13 +84842,13 @@
                   "EXPIRED": 9,
                   "INSUFFICIENT_DATA": 1
                 },
-                "avg_win_pct": 2.1835,
+                "avg_win_pct": 2.1993,
                 "avg_loss_pct": -1.4193,
-                "total_return_pct": -23.0411,
-                "compound_return_pct": -23.4068,
+                "total_return_pct": -21.9039,
+                "compound_return_pct": -22.5364,
                 "max_drawdown_pct": -56.1174,
                 "max_drawdown_pct_additive": -81.0377,
-                "profit_factor": 0.8722
+                "profit_factor": 0.8785
               },
               "SELL": {
                 "count": 85,
@@ -84732,16 +84856,15 @@
                 "direction_accuracy_pct": 71.76,
                 "exit_distribution": {
                   "TP": 44,
-                  "SL": 40,
-                  "INSUFFICIENT_DATA": 1
+                  "SL": 41
                 },
                 "avg_win_pct": 2.2092,
-                "avg_loss_pct": -1.7197,
-                "total_return_pct": 26.6961,
-                "compound_return_pct": 28.1041,
+                "avg_loss_pct": -1.755,
+                "total_return_pct": 25.2505,
+                "compound_return_pct": 26.2498,
                 "max_drawdown_pct": -13.0346,
                 "max_drawdown_pct_additive": -13.8405,
-                "profit_factor": 1.3786
+                "profit_factor": 1.3509
               }
             }
           },
@@ -84755,13 +84878,13 @@
               "EXPIRED": 4,
               "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.3445,
+            "avg_win_pct": 2.3664,
             "avg_loss_pct": -1.6065,
-            "total_return_pct": -19.4556,
-            "compound_return_pct": -20.0632,
+            "total_return_pct": -18.3183,
+            "compound_return_pct": -19.1548,
             "max_drawdown_pct": -36.4535,
             "max_drawdown_pct_additive": -44.0426,
-            "profit_factor": 0.8624,
+            "profit_factor": 0.8704,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -86437,10 +86560,10 @@
                 "side": "BUY",
                 "strength": "zayif",
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 9,
-                "pnl_pct": 0.0699346405228716,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 0.775,
+                "hours_held": 18,
+                "pnl_pct": 1.2071895424836612,
                 "direction_correct": true
               }
             ],
@@ -86488,13 +86611,13 @@
                   "EXPIRED": 1,
                   "INSUFFICIENT_DATA": 1
                 },
-                "avg_win_pct": 2.2425,
+                "avg_win_pct": 2.2899,
                 "avg_loss_pct": -1.6019,
-                "total_return_pct": -8.6565,
-                "compound_return_pct": -9.415,
+                "total_return_pct": -7.5193,
+                "compound_return_pct": -8.3856,
                 "max_drawdown_pct": -19.1164,
                 "max_drawdown_pct_additive": -20.659,
-                "profit_factor": 0.8614
+                "profit_factor": 0.8796
               }
             },
             "by_side": {
@@ -86508,13 +86631,13 @@
                   "EXPIRED": 4,
                   "INSUFFICIENT_DATA": 1
                 },
-                "avg_win_pct": 2.2892,
+                "avg_win_pct": 2.3248,
                 "avg_loss_pct": -1.5583,
-                "total_return_pct": -32.7084,
-                "compound_return_pct": -29.2788,
+                "total_return_pct": -31.5711,
+                "compound_return_pct": -28.4751,
                 "max_drawdown_pct": -39.4783,
                 "max_drawdown_pct_additive": -49.4032,
-                "profit_factor": 0.6913
+                "profit_factor": 0.7021
               },
               "SELL": {
                 "count": 40,
@@ -86541,18 +86664,18 @@
             "win_rate_pct": 34.51,
             "direction_accuracy_pct": 40.49,
             "exit_distribution": {
-              "SL": 184,
+              "SL": 185,
               "TP": 89,
               "EXPIRED": 9,
-              "INSUFFICIENT_DATA": 2
+              "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.3878,
-            "avg_loss_pct": -1.4291,
-            "total_return_pct": -31.8132,
-            "compound_return_pct": -31.2476,
+            "avg_win_pct": 2.3994,
+            "avg_loss_pct": -1.4373,
+            "total_return_pct": -32.1998,
+            "compound_return_pct": -31.5265,
             "max_drawdown_pct": -66.3847,
             "max_drawdown_pct_additive": -107.1839,
-            "profit_factor": 0.8803,
+            "profit_factor": 0.8796,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -89944,10 +90067,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 9,
-                "pnl_pct": 0.0699346405228716,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 0.775,
+                "hours_held": 18,
+                "pnl_pct": 1.2071895424836612,
                 "direction_correct": true
               },
               {
@@ -89955,11 +90078,11 @@
                 "entry_price": 0.766,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 1,
-                "pnl_pct": -0.06083550913838552,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 0.75462736,
+                "hours_held": 2,
+                "pnl_pct": -1.5846788511749408,
                 "direction_correct": true
               }
             ]
@@ -89974,13 +90097,13 @@
               "EXPIRED": 4,
               "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.4672,
+            "avg_win_pct": 2.4949,
             "avg_loss_pct": -1.5726,
-            "total_return_pct": -54.537,
-            "compound_return_pct": -43.6667,
+            "total_return_pct": -53.3997,
+            "compound_return_pct": -43.0265,
             "max_drawdown_pct": -48.9709,
             "max_drawdown_pct_additive": -65.6224,
-            "profit_factor": 0.6497,
+            "profit_factor": 0.657,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -91656,10 +91779,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 9,
-                "pnl_pct": 0.0699346405228716,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 0.775,
+                "hours_held": 18,
+                "pnl_pct": 1.2071895424836612,
                 "direction_correct": true
               }
             ]
@@ -91671,18 +91794,18 @@
             "win_rate_pct": 34.51,
             "direction_accuracy_pct": 40.49,
             "exit_distribution": {
-              "SL": 184,
+              "SL": 185,
               "TP": 89,
               "EXPIRED": 9,
-              "INSUFFICIENT_DATA": 2
+              "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.3878,
-            "avg_loss_pct": -1.4291,
-            "total_return_pct": -31.8132,
-            "compound_return_pct": -31.2476,
+            "avg_win_pct": 2.3994,
+            "avg_loss_pct": -1.4373,
+            "total_return_pct": -32.1998,
+            "compound_return_pct": -31.5265,
             "max_drawdown_pct": -66.3847,
             "max_drawdown_pct_additive": -107.1839,
-            "profit_factor": 0.8803,
+            "profit_factor": 0.8796,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -95074,10 +95197,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 9,
-                "pnl_pct": 0.0699346405228716,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 0.775,
+                "hours_held": 18,
+                "pnl_pct": 1.2071895424836612,
                 "direction_correct": true
               },
               {
@@ -95085,11 +95208,11 @@
                 "entry_price": 0.766,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 1,
-                "pnl_pct": -0.06083550913838552,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 0.75462736,
+                "hours_held": 2,
+                "pnl_pct": -1.5846788511749408,
                 "direction_correct": true
               }
             ]
@@ -95104,13 +95227,13 @@
               "EXPIRED": 4,
               "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.4672,
+            "avg_win_pct": 2.4949,
             "avg_loss_pct": -1.5726,
-            "total_return_pct": -54.537,
-            "compound_return_pct": -43.6667,
+            "total_return_pct": -53.3997,
+            "compound_return_pct": -43.0265,
             "max_drawdown_pct": -48.9709,
             "max_drawdown_pct_additive": -65.6224,
-            "profit_factor": 0.6497,
+            "profit_factor": 0.657,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -96786,10 +96909,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 9,
-                "pnl_pct": 0.0699346405228716,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 0.775,
+                "hours_held": 18,
+                "pnl_pct": 1.2071895424836612,
                 "direction_correct": true
               }
             ]
@@ -96802,17 +96925,17 @@
             "direction_accuracy_pct": 51.76,
             "exit_distribution": {
               "TP": 117,
-              "SL": 157,
+              "SL": 158,
               "EXPIRED": 8,
-              "INSUFFICIENT_DATA": 2
+              "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.116,
-            "avg_loss_pct": -1.5282,
-            "total_return_pct": 6.9359,
-            "compound_return_pct": 1.4881,
+            "avg_win_pct": 2.1254,
+            "avg_loss_pct": -1.5376,
+            "total_return_pct": 6.5493,
+            "compound_return_pct": 1.0765,
             "max_drawdown_pct": -36.0586,
             "max_drawdown_pct_additive": -44.0635,
-            "profit_factor": 1.0278,
+            "profit_factor": 1.0261,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -100204,10 +100327,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 9,
-                "pnl_pct": 0.0699346405228716,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 0.775,
+                "hours_held": 18,
+                "pnl_pct": 1.2071895424836612,
                 "direction_correct": true
               },
               {
@@ -100215,11 +100338,11 @@
                 "entry_price": 0.766,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 1,
-                "pnl_pct": -0.06083550913838552,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 0.75462736,
+                "hours_held": 2,
+                "pnl_pct": -1.5846788511749408,
                 "direction_correct": true
               }
             ]
@@ -100234,13 +100357,13 @@
               "EXPIRED": 2,
               "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.3213,
+            "avg_win_pct": 2.3406,
             "avg_loss_pct": -1.5973,
-            "total_return_pct": 2.7829,
-            "compound_return_pct": -0.3112,
+            "total_return_pct": 3.9202,
+            "compound_return_pct": 0.8217,
             "max_drawdown_pct": -31.7781,
             "max_drawdown_pct_additive": -37.4306,
-            "profit_factor": 1.0207,
+            "profit_factor": 1.0292,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -101952,10 +102075,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 0.7663,
-                "hours_held": 9,
-                "pnl_pct": 0.0699346405228716,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 0.775,
+                "hours_held": 18,
+                "pnl_pct": 1.2071895424836612,
                 "direction_correct": true
               }
             ]
@@ -101965,35 +102088,35 @@
     },
     "SOL": {
       "inst_id": "SOL-USDT-SWAP",
-      "record_count": 285,
+      "record_count": 286,
       "sample_size": 284,
       "direction_accuracy_pct": {
-        "6": 45.42,
-        "12": 46.29,
-        "24": 46.1,
-        "36": 42.14,
-        "48": 39.21
+        "6": 45.26,
+        "12": 46.13,
+        "24": 46.29,
+        "36": 42.35,
+        "48": 39.43
       },
       "in_confidence_band_pct": {
-        "6": 79.58,
-        "12": 77.39,
-        "24": 73.76,
-        "36": 72.5,
-        "48": 69.78
+        "6": 79.65,
+        "12": 77.46,
+        "24": 73.85,
+        "36": 72.6,
+        "48": 69.89
       },
       "mae": {
-        "6": 1.103002,
-        "12": 1.5202,
-        "24": 2.24107,
-        "36": 2.709855,
-        "48": 3.225501
+        "6": 1.101114,
+        "12": 1.515721,
+        "24": 2.235944,
+        "36": 2.707362,
+        "48": 3.214196
       },
       "mape_pct": {
-        "6": 1.264,
-        "12": 1.772,
-        "24": 2.571,
-        "36": 3.098,
-        "48": 3.687
+        "6": 1.263,
+        "12": 1.767,
+        "24": 2.567,
+        "36": 3.099,
+        "48": 3.675
       },
       "predictions": [
         {
@@ -114828,7 +114951,7 @@
               "upper": 62.24732208
             }
           },
-          "direction_correct": null
+          "direction_correct": true
         },
         {
           "generated_at": "2026-12-21T23:59:41Z",
@@ -115105,6 +115228,52 @@
             }
           },
           "direction_correct": null
+        },
+        {
+          "generated_at": "2026-12-23T22:30:38Z",
+          "coin": "SOL",
+          "inst_id": "SOL-USDT-SWAP",
+          "entry_ts": "2026-12-23T22:00:00Z",
+          "entry_price": 59.25,
+          "side": "SELL",
+          "strength": "orta",
+          "expected_move_pct": -1.951,
+          "take_profit": 57.5626768,
+          "stop_loss": 60.26239392,
+          "atr": 0.67492928,
+          "checkpoints": {
+            "6": {
+              "ts": "2026-12-24T04:00:00Z",
+              "value": 58.98173141,
+              "lower": 57.97164154,
+              "upper": 60.03501129
+            },
+            "12": {
+              "ts": "2026-12-24T10:00:00Z",
+              "value": 58.99480438,
+              "lower": 57.65727615,
+              "upper": 60.27588272
+            },
+            "24": {
+              "ts": "2026-12-24T22:00:00Z",
+              "value": 58.59224701,
+              "lower": 57.04972458,
+              "upper": 60.05390167
+            },
+            "36": {
+              "ts": "2026-12-25T10:00:00Z",
+              "value": 58.22993469,
+              "lower": 56.36287689,
+              "upper": 59.90787125
+            },
+            "48": {
+              "ts": "2026-12-25T22:00:00Z",
+              "value": 58.0941658,
+              "lower": 56.11135483,
+              "upper": 59.94701385
+            }
+          },
+          "direction_correct": null
         }
       ],
       "strategies": {
@@ -115120,12 +115289,12 @@
               "INSUFFICIENT_DATA": 2
             },
             "avg_win_pct": 2.3056,
-            "avg_loss_pct": -1.5223,
-            "total_return_pct": -95.4797,
-            "compound_return_pct": -63.55,
+            "avg_loss_pct": -1.5228,
+            "total_return_pct": -95.5817,
+            "compound_return_pct": -63.5875,
             "max_drawdown_pct": -72.8878,
             "max_drawdown_pct_additive": -127.6772,
-            "profit_factor": 0.68,
+            "profit_factor": 0.6798,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -118517,10 +118686,10 @@
                 "side": "SELL",
                 "strength": "zayif",
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 9,
-                "pnl_pct": -1.0562841530054563,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 59.15,
+                "hours_held": 18,
+                "pnl_pct": -1.1075136612021796,
                 "direction_correct": false
               },
               {
@@ -118529,10 +118698,10 @@
                 "side": "SELL",
                 "strength": "orta",
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 1,
-                "pnl_pct": -0.20159160176091293,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 59.15,
+                "hours_held": 10,
+                "pnl_pct": -0.2523874026413754,
                 "direction_correct": false
               }
             ],
@@ -118564,12 +118733,12 @@
                   "INSUFFICIENT_DATA": 1
                 },
                 "avg_win_pct": 2.5938,
-                "avg_loss_pct": -1.334,
-                "total_return_pct": 1.9966,
-                "compound_return_pct": 0.3165,
+                "avg_loss_pct": -1.335,
+                "total_return_pct": 1.9458,
+                "compound_return_pct": 0.2654,
                 "max_drawdown_pct": -29.2705,
                 "max_drawdown_pct_additive": -34.0078,
-                "profit_factor": 1.0293
+                "profit_factor": 1.0286
               },
               "zayif": {
                 "count": 148,
@@ -118582,12 +118751,12 @@
                   "INSUFFICIENT_DATA": 1
                 },
                 "avg_win_pct": 2.3445,
-                "avg_loss_pct": -1.5424,
-                "total_return_pct": -65.0219,
-                "compound_return_pct": -49.1986,
+                "avg_loss_pct": -1.5429,
+                "total_return_pct": -65.0731,
+                "compound_return_pct": -49.2249,
                 "max_drawdown_pct": -50.4562,
                 "max_drawdown_pct_additive": -68.3611,
-                "profit_factor": 0.6023
+                "profit_factor": 0.6021
               }
             },
             "by_side": {
@@ -118618,12 +118787,12 @@
                   "INSUFFICIENT_DATA": 2
                 },
                 "avg_win_pct": 2.0584,
-                "avg_loss_pct": -1.5101,
-                "total_return_pct": -30.7824,
-                "compound_return_pct": -27.6308,
+                "avg_loss_pct": -1.5117,
+                "total_return_pct": -30.8844,
+                "compound_return_pct": -27.7051,
                 "max_drawdown_pct": -36.3777,
                 "max_drawdown_pct_additive": -44.3197,
-                "profit_factor": 0.6815
+                "profit_factor": 0.6808
               }
             }
           },
@@ -118638,12 +118807,12 @@
               "INSUFFICIENT_DATA": 1
             },
             "avg_win_pct": 2.391,
-            "avg_loss_pct": -1.6733,
-            "total_return_pct": -38.4541,
-            "compound_return_pct": -34.1066,
+            "avg_loss_pct": -1.6738,
+            "total_return_pct": -38.5054,
+            "compound_return_pct": -34.1407,
             "max_drawdown_pct": -41.6173,
             "max_drawdown_pct_additive": -52.3251,
-            "profit_factor": 0.7529,
+            "profit_factor": 0.7526,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -120343,10 +120512,10 @@
                 "side": "SELL",
                 "strength": "zayif",
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 9,
-                "pnl_pct": -1.0562841530054563,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 59.15,
+                "hours_held": 18,
+                "pnl_pct": -1.1075136612021796,
                 "direction_correct": false
               }
             ],
@@ -120395,12 +120564,12 @@
                   "INSUFFICIENT_DATA": 1
                 },
                 "avg_win_pct": 2.2221,
-                "avg_loss_pct": -1.6874,
-                "total_return_pct": -25.8966,
-                "compound_return_pct": -23.761,
-                "max_drawdown_pct": -24.4798,
-                "max_drawdown_pct_additive": -26.8484,
-                "profit_factor": 0.6431
+                "avg_loss_pct": -1.6886,
+                "total_return_pct": -25.9479,
+                "compound_return_pct": -23.8005,
+                "max_drawdown_pct": -24.5189,
+                "max_drawdown_pct_additive": -26.8996,
+                "profit_factor": 0.6426
               }
             },
             "by_side": {
@@ -120431,12 +120600,12 @@
                   "INSUFFICIENT_DATA": 1
                 },
                 "avg_win_pct": 2.0665,
-                "avg_loss_pct": -1.7072,
-                "total_return_pct": -0.72,
-                "compound_return_pct": -1.4568,
+                "avg_loss_pct": -1.7096,
+                "total_return_pct": -0.7712,
+                "compound_return_pct": -1.5078,
                 "max_drawdown_pct": -11.7557,
                 "max_drawdown_pct_additive": -12.3198,
-                "profit_factor": 0.9799
+                "profit_factor": 0.9785
               }
             }
           }
@@ -120444,21 +120613,21 @@
         "always_buy": {
           "independent": {
             "count": 284,
-            "win_rate_pct": 31.69,
+            "win_rate_pct": 31.34,
             "direction_accuracy_pct": 36.27,
             "exit_distribution": {
-              "SL": 192,
+              "SL": 193,
               "TP": 84,
               "EXPIRED": 6,
-              "INSUFFICIENT_DATA": 2
+              "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.298,
-            "avg_loss_pct": -1.5174,
-            "total_return_pct": -87.5632,
-            "compound_return_pct": -60.5512,
+            "avg_win_pct": 2.3244,
+            "avg_loss_pct": -1.5192,
+            "total_return_pct": -89.3761,
+            "compound_return_pct": -61.267,
             "max_drawdown_pct": -69.8586,
             "max_drawdown_pct_additive": -115.9078,
-            "profit_factor": 0.7026,
+            "profit_factor": 0.6983,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -123850,10 +124019,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 9,
-                "pnl_pct": 0.8562841530054562,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 59.15,
+                "hours_held": 18,
+                "pnl_pct": 0.9075136612021796,
                 "direction_correct": true
               },
               {
@@ -123861,11 +124030,11 @@
                 "entry_price": 59.06,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 1,
-                "pnl_pct": 0.001591601760912914,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T15:00:00Z",
+                "exit_price": 58.01902788,
+                "hours_held": 3,
+                "pnl_pct": -1.8625670758550668,
                 "direction_correct": true
               }
             ]
@@ -123880,13 +124049,13 @@
               "EXPIRED": 4,
               "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.4978,
+            "avg_win_pct": 2.4989,
             "avg_loss_pct": -1.6442,
-            "total_return_pct": -50.3726,
-            "compound_return_pct": -41.5286,
+            "total_return_pct": -50.3214,
+            "compound_return_pct": -41.4989,
             "max_drawdown_pct": -47.1293,
             "max_drawdown_pct_additive": -61.1202,
-            "profit_factor": 0.6905,
+            "profit_factor": 0.6908,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -125610,10 +125779,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 9,
-                "pnl_pct": 0.8562841530054562,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 59.15,
+                "hours_held": 18,
+                "pnl_pct": 0.9075136612021796,
                 "direction_correct": true
               }
             ]
@@ -125622,21 +125791,21 @@
         "momentum": {
           "independent": {
             "count": 284,
-            "win_rate_pct": 31.69,
+            "win_rate_pct": 31.34,
             "direction_accuracy_pct": 36.27,
             "exit_distribution": {
-              "SL": 192,
+              "SL": 193,
               "TP": 84,
               "EXPIRED": 6,
-              "INSUFFICIENT_DATA": 2
+              "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.298,
-            "avg_loss_pct": -1.5174,
-            "total_return_pct": -87.5632,
-            "compound_return_pct": -60.5512,
+            "avg_win_pct": 2.3244,
+            "avg_loss_pct": -1.5192,
+            "total_return_pct": -89.3761,
+            "compound_return_pct": -61.267,
             "max_drawdown_pct": -69.8586,
             "max_drawdown_pct_additive": -115.9078,
-            "profit_factor": 0.7026,
+            "profit_factor": 0.6983,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -129028,10 +129197,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 9,
-                "pnl_pct": 0.8562841530054562,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 59.15,
+                "hours_held": 18,
+                "pnl_pct": 0.9075136612021796,
                 "direction_correct": true
               },
               {
@@ -129039,11 +129208,11 @@
                 "entry_price": 59.06,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 1,
-                "pnl_pct": 0.001591601760912914,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T15:00:00Z",
+                "exit_price": 58.01902788,
+                "hours_held": 3,
+                "pnl_pct": -1.8625670758550668,
                 "direction_correct": true
               }
             ]
@@ -129058,13 +129227,13 @@
               "EXPIRED": 4,
               "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.4978,
+            "avg_win_pct": 2.4989,
             "avg_loss_pct": -1.6442,
-            "total_return_pct": -50.3726,
-            "compound_return_pct": -41.5286,
+            "total_return_pct": -50.3214,
+            "compound_return_pct": -41.4989,
             "max_drawdown_pct": -47.1293,
             "max_drawdown_pct_additive": -61.1202,
-            "profit_factor": 0.6905,
+            "profit_factor": 0.6908,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -130788,10 +130957,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 9,
-                "pnl_pct": 0.8562841530054562,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 59.15,
+                "hours_held": 18,
+                "pnl_pct": 0.9075136612021796,
                 "direction_correct": true
               }
             ]
@@ -130808,10 +130977,10 @@
               "EXPIRED": 9,
               "INSUFFICIENT_DATA": 2
             },
-            "avg_win_pct": 2.2099,
-            "avg_loss_pct": -1.5279,
-            "total_return_pct": -75.0916,
-            "compound_return_pct": -55.2701,
+            "avg_win_pct": 2.2104,
+            "avg_loss_pct": -1.5281,
+            "total_return_pct": -75.0911,
+            "compound_return_pct": -55.2702,
             "max_drawdown_pct": -57.01,
             "max_drawdown_pct_additive": -79.1184,
             "profit_factor": 0.7386,
@@ -134206,10 +134375,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 9,
-                "pnl_pct": 0.8562841530054562,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 59.15,
+                "hours_held": 18,
+                "pnl_pct": 0.9075136612021796,
                 "direction_correct": true
               },
               {
@@ -134218,10 +134387,10 @@
                 "side": "SELL",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 1,
-                "pnl_pct": -0.20159160176091293,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 59.15,
+                "hours_held": 10,
+                "pnl_pct": -0.2523874026413754,
                 "direction_correct": false
               }
             ]
@@ -134236,13 +134405,13 @@
               "EXPIRED": 4,
               "INSUFFICIENT_DATA": 1
             },
-            "avg_win_pct": 2.3156,
+            "avg_win_pct": 2.3166,
             "avg_loss_pct": -1.625,
-            "total_return_pct": -36.9755,
-            "compound_return_pct": -32.9404,
+            "total_return_pct": -36.9243,
+            "compound_return_pct": -32.9063,
             "max_drawdown_pct": -35.6787,
             "max_drawdown_pct_additive": -41.204,
-            "profit_factor": 0.7579,
+            "profit_factor": 0.7583,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -135966,10 +136135,10 @@
                 "side": "BUY",
                 "strength": null,
                 "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 59.12,
-                "hours_held": 9,
-                "pnl_pct": 0.8562841530054562,
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 59.15,
+                "hours_held": 18,
+                "pnl_pct": 0.9075136612021796,
                 "direction_correct": true
               }
             ]
@@ -135979,35 +136148,35 @@
     },
     "AVAX": {
       "inst_id": "AVAX-USDT-SWAP",
-      "record_count": 285,
+      "record_count": 286,
       "sample_size": 284,
       "direction_accuracy_pct": {
-        "6": 51.06,
-        "12": 51.59,
-        "24": 51.42,
-        "36": 47.5,
-        "48": 44.6
+        "6": 50.88,
+        "12": 51.76,
+        "24": 51.24,
+        "36": 47.33,
+        "48": 44.8
       },
       "in_confidence_band_pct": {
-        "6": 79.23,
-        "12": 77.03,
-        "24": 73.05,
-        "36": 75.0,
-        "48": 72.3
+        "6": 79.3,
+        "12": 77.11,
+        "24": 73.14,
+        "36": 75.09,
+        "48": 72.4
       },
       "mae": {
-        "6": 0.128535,
-        "12": 0.191156,
-        "24": 0.264963,
-        "36": 0.3204,
-        "48": 0.363571
+        "6": 0.128283,
+        "12": 0.190487,
+        "24": 0.264053,
+        "36": 0.319655,
+        "48": 0.36277
       },
       "mape_pct": {
-        "6": 1.494,
-        "12": 2.263,
-        "24": 3.142,
-        "36": 3.819,
-        "48": 4.319
+        "6": 1.492,
+        "12": 2.255,
+        "24": 3.131,
+        "36": 3.812,
+        "48": 4.313
       },
       "predictions": [
         {
@@ -148842,7 +149011,7 @@
               "upper": 6.11586475
             }
           },
-          "direction_correct": null
+          "direction_correct": true
         },
         {
           "generated_at": "2026-12-21T23:59:41Z",
@@ -149119,6 +149288,52 @@
             }
           },
           "direction_correct": null
+        },
+        {
+          "generated_at": "2026-12-23T22:30:38Z",
+          "coin": "AVAX",
+          "inst_id": "AVAX-USDT-SWAP",
+          "entry_ts": "2026-12-23T22:00:00Z",
+          "entry_price": 5.847,
+          "side": "SELL",
+          "strength": "orta",
+          "expected_move_pct": -1.528,
+          "take_profit": 5.70470212,
+          "stop_loss": 5.93237873,
+          "atr": 0.05691915,
+          "checkpoints": {
+            "6": {
+              "ts": "2026-12-24T04:00:00Z",
+              "value": 5.83959961,
+              "lower": 5.69963789,
+              "upper": 5.98446369
+            },
+            "12": {
+              "ts": "2026-12-24T10:00:00Z",
+              "value": 5.83312035,
+              "lower": 5.65158701,
+              "upper": 6.02861881
+            },
+            "24": {
+              "ts": "2026-12-24T22:00:00Z",
+              "value": 5.80766439,
+              "lower": 5.57777452,
+              "upper": 6.05202389
+            },
+            "36": {
+              "ts": "2026-12-25T10:00:00Z",
+              "value": 5.77595139,
+              "lower": 5.49883032,
+              "upper": 6.07973146
+            },
+            "48": {
+              "ts": "2026-12-25T22:00:00Z",
+              "value": 5.75765896,
+              "lower": 5.45617914,
+              "upper": 6.09384203
+            }
+          },
+          "direction_correct": null
         }
       ],
       "strategies": {
@@ -149126,20 +149341,19 @@
           "independent": {
             "count": 284,
             "win_rate_pct": 37.32,
-            "direction_accuracy_pct": 44.01,
+            "direction_accuracy_pct": 43.66,
             "exit_distribution": {
-              "SL": 175,
+              "SL": 177,
               "TP": 103,
-              "EXPIRED": 4,
-              "INSUFFICIENT_DATA": 2
+              "EXPIRED": 4
             },
             "avg_win_pct": 2.8567,
-            "avg_loss_pct": -1.8205,
-            "total_return_pct": -21.2417,
-            "compound_return_pct": -25.5715,
+            "avg_loss_pct": -1.8384,
+            "total_return_pct": -24.4354,
+            "compound_return_pct": -27.9337,
             "max_drawdown_pct": -40.5204,
             "max_drawdown_pct_additive": -48.2928,
-            "profit_factor": 0.9344,
+            "profit_factor": 0.9253,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -152487,7 +152701,7 @@
                 "exit_price": 5.62187398,
                 "hours_held": 8,
                 "pnl_pct": 1.7870161431064533,
-                "direction_correct": true
+                "direction_correct": false
               },
               {
                 "entry_ts": "2026-12-22T05:00:00Z",
@@ -152530,11 +152744,11 @@
                 "entry_price": 5.701,
                 "side": "SELL",
                 "strength": "zayif",
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 9,
-                "pnl_pct": -0.18770391159447083,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 5.8060777,
+                "hours_held": 18,
+                "pnl_pct": -1.9431450622697743,
                 "direction_correct": false
               },
               {
@@ -152542,11 +152756,11 @@
                 "entry_price": 5.703,
                 "side": "SELL",
                 "strength": "zayif",
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 1,
-                "pnl_pct": -0.1526038926880609,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T20:00:00Z",
+                "exit_price": 5.78802236,
+                "hours_held": 8,
+                "pnl_pct": -1.5908356128353573,
                 "direction_correct": false
               }
             ],
@@ -152571,7 +152785,7 @@
               "orta": {
                 "count": 89,
                 "win_rate_pct": 33.71,
-                "direction_accuracy_pct": 41.57,
+                "direction_accuracy_pct": 40.45,
                 "exit_distribution": {
                   "SL": 59,
                   "TP": 30
@@ -152589,18 +152803,17 @@
                 "win_rate_pct": 41.18,
                 "direction_accuracy_pct": 46.22,
                 "exit_distribution": {
-                  "SL": 67,
+                  "SL": 69,
                   "TP": 48,
-                  "EXPIRED": 2,
-                  "INSUFFICIENT_DATA": 2
+                  "EXPIRED": 2
                 },
                 "avg_win_pct": 2.7007,
-                "avg_loss_pct": -1.7023,
-                "total_return_pct": 13.1723,
-                "compound_return_pct": 10.5708,
+                "avg_loss_pct": -1.7479,
+                "total_return_pct": 9.9786,
+                "compound_return_pct": 7.0615,
                 "max_drawdown_pct": -20.2943,
                 "max_drawdown_pct_additive": -22.2203,
-                "profit_factor": 1.1105
+                "profit_factor": 1.0816
               }
             },
             "by_side": {
@@ -152624,20 +152837,19 @@
               "SELL": {
                 "count": 89,
                 "win_rate_pct": 51.69,
-                "direction_accuracy_pct": 52.81,
+                "direction_accuracy_pct": 51.69,
                 "exit_distribution": {
-                  "SL": 40,
+                  "SL": 42,
                   "TP": 45,
-                  "EXPIRED": 2,
-                  "INSUFFICIENT_DATA": 2
+                  "EXPIRED": 2
                 },
                 "avg_win_pct": 2.6814,
-                "avg_loss_pct": -1.8724,
-                "total_return_pct": 42.8333,
-                "compound_return_pct": 49.2717,
+                "avg_loss_pct": -1.9467,
+                "total_return_pct": 39.6396,
+                "compound_return_pct": 44.5341,
                 "max_drawdown_pct": -26.3454,
                 "max_drawdown_pct_additive": -30.0384,
-                "profit_factor": 1.532
+                "profit_factor": 1.4736
               }
             }
           },
@@ -152646,18 +152858,17 @@
             "win_rate_pct": 37.01,
             "direction_accuracy_pct": 50.65,
             "exit_distribution": {
-              "SL": 96,
+              "SL": 97,
               "TP": 55,
-              "EXPIRED": 2,
-              "INSUFFICIENT_DATA": 1
+              "EXPIRED": 2
             },
             "avg_win_pct": 3.0293,
-            "avg_loss_pct": -1.9001,
-            "total_return_pct": -11.6361,
-            "compound_return_pct": -15.2782,
+            "avg_loss_pct": -1.9182,
+            "total_return_pct": -13.3916,
+            "compound_return_pct": -16.7682,
             "max_drawdown_pct": -31.7622,
             "max_drawdown_pct_additive": -36.7622,
-            "profit_factor": 0.9369,
+            "profit_factor": 0.928,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -154500,11 +154711,11 @@
                 "entry_price": 5.701,
                 "side": "SELL",
                 "strength": "zayif",
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 9,
-                "pnl_pct": -0.18770391159447083,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T22:00:00Z",
+                "exit_price": 5.8060777,
+                "hours_held": 18,
+                "pnl_pct": -1.9431450622697743,
                 "direction_correct": false
               }
             ],
@@ -154547,17 +154758,16 @@
                 "win_rate_pct": 45.0,
                 "direction_accuracy_pct": 51.67,
                 "exit_distribution": {
-                  "SL": 32,
-                  "TP": 27,
-                  "INSUFFICIENT_DATA": 1
+                  "SL": 33,
+                  "TP": 27
                 },
                 "avg_win_pct": 2.6536,
-                "avg_loss_pct": -1.7275,
-                "total_return_pct": 14.6378,
-                "compound_return_pct": 13.9618,
+                "avg_loss_pct": -1.7807,
+                "total_return_pct": 12.8823,
+                "compound_return_pct": 11.9575,
                 "max_drawdown_pct": -15.9483,
                 "max_drawdown_pct_additive": -17.0586,
-                "profit_factor": 1.2568
+                "profit_factor": 1.2192
               }
             },
             "by_side": {
@@ -154584,17 +154794,16 @@
                 "direction_accuracy_pct": 63.04,
                 "exit_distribution": {
                   "TP": 22,
-                  "SL": 22,
-                  "EXPIRED": 1,
-                  "INSUFFICIENT_DATA": 1
+                  "SL": 23,
+                  "EXPIRED": 1
                 },
                 "avg_win_pct": 3.0545,
-                "avg_loss_pct": -1.9637,
-                "total_return_pct": 25.0888,
-                "compound_return_pct": 26.3453,
+                "avg_loss_pct": -2.04,
+                "total_return_pct": 23.3334,
+                "compound_return_pct": 24.1233,
                 "max_drawdown_pct": -9.5553,
                 "max_drawdown_pct_additive": -9.7659,
-                "profit_factor": 1.5555
+                "profit_factor": 1.4973
               }
             }
           }
@@ -154603,20 +154812,19 @@
           "independent": {
             "count": 284,
             "win_rate_pct": 28.52,
-            "direction_accuracy_pct": 42.25,
+            "direction_accuracy_pct": 42.61,
             "exit_distribution": {
-              "SL": 200,
+              "SL": 202,
               "TP": 77,
-              "EXPIRED": 5,
-              "INSUFFICIENT_DATA": 2
+              "EXPIRED": 5
             },
             "avg_win_pct": 2.9198,
-            "avg_loss_pct": -1.7911,
-            "total_return_pct": -127.0873,
-            "compound_return_pct": -74.0066,
+            "avg_loss_pct": -1.8082,
+            "total_return_pct": -130.5616,
+            "compound_return_pct": -74.9022,
             "max_drawdown_pct": -75.8436,
             "max_drawdown_pct_additive": -135.7426,
-            "profit_factor": 0.6505,
+            "profit_factor": 0.6443,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -157964,7 +158172,7 @@
                 "exit_price": 5.66512439,
                 "hours_held": 6,
                 "pnl_pct": -1.2322096858638754,
-                "direction_correct": false
+                "direction_correct": true
               },
               {
                 "entry_ts": "2026-12-22T05:00:00Z",
@@ -158007,11 +158215,11 @@
                 "entry_price": 5.701,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 9,
-                "pnl_pct": -0.012296088405529176,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 5.5959223,
+                "hours_held": 10,
+                "pnl_pct": -1.9431450622697743,
                 "direction_correct": true
               },
               {
@@ -158019,11 +158227,11 @@
                 "entry_price": 5.703,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 1,
-                "pnl_pct": -0.04739610731193909,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 5.61797764,
+                "hours_held": 2,
+                "pnl_pct": -1.5908356128353573,
                 "direction_correct": true
               }
             ]
@@ -158031,20 +158239,19 @@
           "single_position": {
             "count": 157,
             "win_rate_pct": 28.66,
-            "direction_accuracy_pct": 41.4,
+            "direction_accuracy_pct": 42.04,
             "exit_distribution": {
-              "SL": 110,
+              "SL": 111,
               "TP": 43,
-              "EXPIRED": 3,
-              "INSUFFICIENT_DATA": 1
+              "EXPIRED": 3
             },
             "avg_win_pct": 2.8964,
-            "avg_loss_pct": -1.8614,
-            "total_return_pct": -78.141,
-            "compound_return_pct": -56.1664,
+            "avg_loss_pct": -1.8787,
+            "total_return_pct": -80.0718,
+            "compound_return_pct": -57.0129,
             "max_drawdown_pct": -59.2381,
             "max_drawdown_pct_additive": -86.0589,
-            "profit_factor": 0.6252,
+            "profit_factor": 0.6194,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -159892,7 +160099,7 @@
                 "exit_price": 5.66512439,
                 "hours_held": 6,
                 "pnl_pct": -1.2322096858638754,
-                "direction_correct": false
+                "direction_correct": true
               },
               {
                 "entry_ts": "2026-12-22T05:00:00Z",
@@ -159923,11 +160130,11 @@
                 "entry_price": 5.701,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 9,
-                "pnl_pct": -0.012296088405529176,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 5.5959223,
+                "hours_held": 10,
+                "pnl_pct": -1.9431450622697743,
                 "direction_correct": true
               }
             ]
@@ -159937,20 +160144,19 @@
           "independent": {
             "count": 284,
             "win_rate_pct": 28.52,
-            "direction_accuracy_pct": 42.25,
+            "direction_accuracy_pct": 42.61,
             "exit_distribution": {
-              "SL": 200,
+              "SL": 202,
               "TP": 77,
-              "EXPIRED": 5,
-              "INSUFFICIENT_DATA": 2
+              "EXPIRED": 5
             },
             "avg_win_pct": 2.9198,
-            "avg_loss_pct": -1.7911,
-            "total_return_pct": -127.0873,
-            "compound_return_pct": -74.0066,
+            "avg_loss_pct": -1.8082,
+            "total_return_pct": -130.5616,
+            "compound_return_pct": -74.9022,
             "max_drawdown_pct": -75.8436,
             "max_drawdown_pct_additive": -135.7426,
-            "profit_factor": 0.6505,
+            "profit_factor": 0.6443,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -163298,7 +163504,7 @@
                 "exit_price": 5.66512439,
                 "hours_held": 6,
                 "pnl_pct": -1.2322096858638754,
-                "direction_correct": false
+                "direction_correct": true
               },
               {
                 "entry_ts": "2026-12-22T05:00:00Z",
@@ -163341,11 +163547,11 @@
                 "entry_price": 5.701,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 9,
-                "pnl_pct": -0.012296088405529176,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 5.5959223,
+                "hours_held": 10,
+                "pnl_pct": -1.9431450622697743,
                 "direction_correct": true
               },
               {
@@ -163353,11 +163559,11 @@
                 "entry_price": 5.703,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 1,
-                "pnl_pct": -0.04739610731193909,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 5.61797764,
+                "hours_held": 2,
+                "pnl_pct": -1.5908356128353573,
                 "direction_correct": true
               }
             ]
@@ -163365,20 +163571,19 @@
           "single_position": {
             "count": 157,
             "win_rate_pct": 28.66,
-            "direction_accuracy_pct": 41.4,
+            "direction_accuracy_pct": 42.04,
             "exit_distribution": {
-              "SL": 110,
+              "SL": 111,
               "TP": 43,
-              "EXPIRED": 3,
-              "INSUFFICIENT_DATA": 1
+              "EXPIRED": 3
             },
             "avg_win_pct": 2.8964,
-            "avg_loss_pct": -1.8614,
-            "total_return_pct": -78.141,
-            "compound_return_pct": -56.1664,
+            "avg_loss_pct": -1.8787,
+            "total_return_pct": -80.0718,
+            "compound_return_pct": -57.0129,
             "max_drawdown_pct": -59.2381,
             "max_drawdown_pct_additive": -86.0589,
-            "profit_factor": 0.6252,
+            "profit_factor": 0.6194,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -165226,7 +165431,7 @@
                 "exit_price": 5.66512439,
                 "hours_held": 6,
                 "pnl_pct": -1.2322096858638754,
-                "direction_correct": false
+                "direction_correct": true
               },
               {
                 "entry_ts": "2026-12-22T05:00:00Z",
@@ -165257,11 +165462,11 @@
                 "entry_price": 5.701,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 9,
-                "pnl_pct": -0.012296088405529176,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 5.5959223,
+                "hours_held": 10,
+                "pnl_pct": -1.9431450622697743,
                 "direction_correct": true
               }
             ]
@@ -165271,20 +165476,19 @@
           "independent": {
             "count": 284,
             "win_rate_pct": 34.86,
-            "direction_accuracy_pct": 52.11,
+            "direction_accuracy_pct": 52.46,
             "exit_distribution": {
               "TP": 97,
-              "SL": 180,
-              "EXPIRED": 5,
-              "INSUFFICIENT_DATA": 2
+              "SL": 182,
+              "EXPIRED": 5
             },
             "avg_win_pct": 2.7322,
-            "avg_loss_pct": -1.8524,
-            "total_return_pct": -72.2041,
-            "compound_return_pct": -55.0464,
+            "avg_loss_pct": -1.8706,
+            "total_return_pct": -75.5731,
+            "compound_return_pct": -56.5495,
             "max_drawdown_pct": -58.9353,
             "max_drawdown_pct_additive": -81.6269,
-            "profit_factor": 0.7893,
+            "profit_factor": 0.7816,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -168632,7 +168836,7 @@
                 "exit_price": 5.66512439,
                 "hours_held": 6,
                 "pnl_pct": -1.2322096858638754,
-                "direction_correct": false
+                "direction_correct": true
               },
               {
                 "entry_ts": "2026-12-22T05:00:00Z",
@@ -168675,11 +168879,11 @@
                 "entry_price": 5.701,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 9,
-                "pnl_pct": -0.012296088405529176,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 5.5959223,
+                "hours_held": 10,
+                "pnl_pct": -1.9431450622697743,
                 "direction_correct": true
               },
               {
@@ -168687,11 +168891,11 @@
                 "entry_price": 5.703,
                 "side": "SELL",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 1,
-                "pnl_pct": -0.1526038926880609,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T20:00:00Z",
+                "exit_price": 5.78802236,
+                "hours_held": 8,
+                "pnl_pct": -1.5908356128353573,
                 "direction_correct": false
               }
             ]
@@ -168702,17 +168906,16 @@
             "direction_accuracy_pct": 55.19,
             "exit_distribution": {
               "TP": 53,
-              "SL": 98,
-              "EXPIRED": 2,
-              "INSUFFICIENT_DATA": 1
+              "SL": 99,
+              "EXPIRED": 2
             },
             "avg_win_pct": 2.8976,
-            "avg_loss_pct": -1.9301,
-            "total_return_pct": -36.5357,
-            "compound_return_pct": -33.7486,
+            "avg_loss_pct": -1.9494,
+            "total_return_pct": -38.4666,
+            "compound_return_pct": -35.028,
             "max_drawdown_pct": -40.5838,
             "max_drawdown_pct_additive": -47.734,
-            "profit_factor": 0.8107,
+            "profit_factor": 0.8027,
             "trades": [
               {
                 "entry_ts": "2026-09-12T20:00:00Z",
@@ -170555,11 +170758,11 @@
                 "entry_price": 5.701,
                 "side": "BUY",
                 "strength": null,
-                "exit_reason": "INSUFFICIENT_DATA",
-                "exit_ts": "2026-12-23T13:00:00Z",
-                "exit_price": 5.706,
-                "hours_held": 9,
-                "pnl_pct": -0.012296088405529176,
+                "exit_reason": "SL",
+                "exit_ts": "2026-12-23T14:00:00Z",
+                "exit_price": 5.5959223,
+                "hours_held": 10,
+                "pnl_pct": -1.9431450622697743,
                 "direction_correct": true
               }
             ]
